@@ -1,0 +1,7 @@
+{
+  "extends": "@repo/typescript-config/bun-cli.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": ["src/**/*.ts"]
+}

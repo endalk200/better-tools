@@ -17,6 +17,7 @@ coverage
 
 # Turbo
 .turbo
+.cursor
 
 # Vercel
 .vercel
@@ -26,6 +27,7 @@ coverage
 out/
 build
 dist
+*.tgz
 
 
 # Debug
